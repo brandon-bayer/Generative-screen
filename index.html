@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Upload a photo and transform it into a mesmerizing animated kaleidoscope">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Kaleidoscope</title>
+</head>
+<body>
+  <!-- Upload Screen -->
+  <div id="upload-screen">
+    <h1 class="upload-title">Kaleidoscope</h1>
+    <p class="upload-subtitle">Transform your photos into living art</p>
+    <div id="upload-area" class="upload-area">
+      <div class="upload-icon">&#x1F4F7;</div>
+      <div class="upload-label">Tap to upload a photo</div>
+      <div class="upload-hint">or take one with your camera</div>
+    </div>
+    <input type="file" id="photo-input" accept="image/*">
+  </div>
+
+  <!-- Kaleidoscope Canvas -->
+  <canvas id="kaleidoscope"></canvas>
+
+  <!-- Instructions Toast -->
+  <div id="instructions">
+    Drag to rotate &bull; Pinch to zoom &bull; Tap to change pattern &bull; Tilt phone for motion
+  </div>
+
+  <!-- Controls Overlay -->
+  <div id="controls" class="hidden">
+    <button id="new-photo-btn" class="ctrl-btn">New Photo</button>
+    <div id="segment-display">
+      <span id="segment-value" class="value">6</span>
+      <span class="label">Segments</span>
+    </div>
+    <button id="motion-btn" class="ctrl-btn">Enable Motion</button>
+  </div>
+
+  <!-- Loading Indicator -->
+  <div id="loading" class="loading hidden">
+    <div class="spinner"></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
